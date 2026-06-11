@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Proteja-se Online — Projeto social Hero de educação digital, segurança na internet e inclusão tecnológica para comunidades vulneráveis.">
+  <meta name="keywords"
+    content="proteja-se online, hero, projeto social, segurança digital, educação digital, inclusão">
+  <meta name="author" content="Projeto Hero — Proteja-se Online">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Proteja-se Online | Projeto Social Hero">
+  <meta property="og:description"
+    content="Educação digital, segurança na internet e formação cidadã para transformar comunidades.">
+  <meta property="og:image" content="img/hero-main.svg">
+  <meta property="og:locale" content="pt_BR">
+
+  <title>Proteja-se Online | Projeto Social Hero</title>
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+
+  <!-- Tipografia Mozilla -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Mozilla+Headline:wght@400;600;700&family=Mozilla+Text:wght@400;500;600&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <header class="header" id="header" role="banner">
+    <nav class="nav container" aria-label="Navegação principal">
+      <a href="#inicio" class="nav__logo" aria-label="Proteja-se Online — Início">
+        <img src="img/Logo.svg" alt="Logo Proteja-se Online" width="180" height="54">
+      </a>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navMenu">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+
+      <ul class="nav__menu" id="navMenu" role="menubar">
+        <li role="none"><a href="#inicio" class="nav__link active" role="menuitem" data-section="inicio">Início</a></li>
+        <li role="none"><a href="#sobre" class="nav__link" role="menuitem" data-section="sobre">Sobre o Projeto</a></li>
+        <li role="none"><a href="#impacto" class="nav__link" role="menuitem" data-section="impacto">Impacto na
+            Comunidade</a></li>
+        <li role="none"><a href="#ministrantes" class="nav__link" role="menuitem"
+            data-section="ministrantes">Ministrantes</a></li>
+        <li role="none"><a href="#galeria" class="nav__link" role="menuitem" data-section="galeria">Galeria</a></li>
+        <li role="none"><a href="#resultados" class="nav__link" role="menuitem" data-section="resultados">Resultados</a>
+        </li>
+        <li role="none"><a href="#conclusao" class="nav__link" role="menuitem" data-section="conclusao">Conclusão</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ==================== HERO ==================== -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+
+      <div class="container hero__container">
+        <div class="hero__content">
+          <h1 class="hero__title" id="hero-title">Proteja-se Online</h1>
+          <p class="hero__subtitle">Transformando vidas através da educação digital e da segurança na internet</p>
+          <p class="hero__description">
+            Um projeto social dedicado a capacitar comunidades com conhecimento sobre proteção digital,
+            uso consciente da tecnologia e inclusão no mundo online.
+          </p>
+          <a href="#sobre" class="btn btn--primary hero__cta">
+            Explorar o Projeto
+            <svg class="btn__icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+              stroke="currentColor" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 13.5 12 21m0 0-7.5-7.5M12 21V3" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="hero__image-wrapper">
+          <img src="/img/hero.jpg" alt="" aria-hidden="true" class="hero__image" width="800" height="600"
+            loading="eager">
+        </div>
+      </div>
+
+      <div class="hero__scroll" aria-hidden="true">
+        <span class="hero__scroll-text">Role para explorar</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ==================== SOBRE O PROJETO ==================== -->
+    <section class="section sobre" id="sobre" aria-labelledby="sobre-title">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="label">Nossa Missão</span>
+          <h2 class="section__title" id="sobre-title">Sobre o Projeto</h2>
+          <div class="section__divider" aria-hidden="true"></div>
+        </div>
+
+        <div class="sobre__grid">
+          <div class="sobre__text reveal">
+            <p>
+              O <strong>Proteja-se Online</strong> é uma iniciativa desenvolvida para levar educação digital a
+              comunidades que enfrentam barreiras de acesso
+              à tecnologia e à informação.
+            </p>
+            <p>
+              Por meio de oficinas práticas e conteúdos acessíveis, o projeto aborda temas essenciais como
+              segurança de senhas, privacidade de dados, identificação de golpes digitais e uso responsável
+              das redes sociais.
+            </p>
+            <p>
+              Nossa proposta é democratizar o conhecimento digital, garantindo que todos possam navegar
+              na internet com autonomia, confiança e proteção — independentemente da idade, renda ou
+              nível de escolaridade.
+            </p>
+            <ul class="sobre__list">
+              <li>
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                  stroke="currentColor" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+                </svg>
+                Oficinas presenciais e interativas
+              </li>
+              <li>
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                  stroke="currentColor" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+                </svg>
+                Material didático acessível
+              </li>
+              <li>
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                  stroke="currentColor" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+                </svg>
+                Acompanhamento pós-oficina
+              </li>
+            </ul>
+          </div>
+
+          <div class="sobre__image reveal">
+            <img src="/img/sobre.jpg" alt="Conclusão do projeto social" width="700" height="500" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== IMPACTO NA COMUNIDADE ==================== -->
+    <section class="section impacto" id="impacto" aria-labelledby="impacto-title">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="label">Transformação Social</span>
+          <h2 class="section__title" id="impacto-title">O que esse projeto impacta na comunidade</h2>
+          <div class="section__divider" aria-hidden="true"></div>
+          <p class="section__description">
+            Cada oficina gera um efeito multiplicador de conhecimento, fortalecendo indivíduos
+            e fortalecendo toda a comunidade.
+          </p>
+        </div>
+
+        <div class="impacto__grid">
+          <!-- Card: Inclusão Digital -->
+          <article class="impacto__card reveal">
+            <div class="impacto__icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M18 18.72a9.094 9.094 0 0 0 3.741-.479 3 3 0 0 0-4.682-2.72m.94 3.198.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0 1 12 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 0 1 6 18.719m12 0a5.971 5.971 0 0 0-.941-3.197m0 0A5.995 5.995 0 0 0 12 12.75a5.995 5.995 0 0 0-5.058 2.772m0 0a3 3 0 0 0-4.681 2.72 8.986 8.986 0 0 0 3.74.477m.94-3.197a5.971 5.971 0 0 0-.94 3.197M15 6.75a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm6 2.25a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Zm-13.5 0a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Z" />
+              </svg>
+            </div>
+            <h3 class="impacto__card-title">Inclusão Digital</h3>
+            <p class="impacto__card-text">Reduz a exclusão tecnológica, garantindo que todos tenham acesso ao
+              conhecimento digital essencial.</p>
+          </article>
+
+          <!-- Card: Educação -->
+          <article class="impacto__card reveal">
+            <div class="impacto__icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25" />
+              </svg>
+            </div>
+            <h3 class="impacto__card-title">Educação</h3>
+            <p class="impacto__card-text">Promove aprendizado contínuo sobre tecnologia, ampliando horizontes e
+              oportunidades de desenvolvimento.</p>
+          </article>
+
+          <!-- Card: Conscientização -->
+          <article class="impacto__card reveal">
+            <div class="impacto__icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M12 18v-5.25m0 0a6.01 6.01 0 0 0 1.5-.189m-1.5.189a6.01 6.01 0 0 1-1.5-.189m3.75 7.478a12.06 12.06 0 0 1-4.5 0m3.75 2.383a14.406 14.406 0 0 1-3 0M14.25 18v-.192c0-.983.658-1.823 1.508-2.316a7.5 7.5 0 1 0-7.517 0c.85.493 1.509 1.333 1.509 2.316V18" />
+              </svg>
+            </div>
+            <h3 class="impacto__card-title">Conscientização</h3>
+            <p class="impacto__card-text">Desperta a reflexão crítica sobre riscos digitais e comportamentos seguros no
+              ambiente online.</p>
+          </article>
+
+          <!-- Card: Segurança Digital -->
+          <article class="impacto__card reveal">
+            <div class="impacto__icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M9 12.75 11.25 15 15 9.75m-3-7.036A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285Z" />
+              </svg>
+            </div>
+            <h3 class="impacto__card-title">Segurança Digital</h3>
+            <p class="impacto__card-text">Capacita participantes a proteger dados pessoais, evitar fraudes e navegar com
+              segurança.</p>
+          </article>
+
+          <!-- Card: Desenvolvimento Social -->
+          <article class="impacto__card reveal">
+            <div class="impacto__icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M2.25 18 9 11.25l4.306 4.306a11.95 11.95 0 0 1 5.814-5.518l2.74-1.22m0 0-5.94-2.281m5.94 2.28-2.28 5.941" />
+              </svg>
+            </div>
+            <h3 class="impacto__card-title">Desenvolvimento Social</h3>
+            <p class="impacto__card-text">Fortalece vínculos comunitários e cria redes de apoio mútuo no universo
+              digital.</p>
+          </article>
+
+          <!-- Card: Formação Cidadã -->
+          <article class="impacto__card reveal">
+            <div class="impacto__icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M12 21v-8.25M15.75 21v-8.25M8.25 21v-8.25M3 9l9-6 9 6m-1.5 12V10.332A48.36 48.36 0 0 0 12 9.75c-2.551 0-5.056.2-7.5.582V21M3 21h18M12 6.75h.008v.008H12V6.75Z" />
+              </svg>
+            </div>
+            <h3 class="impacto__card-title">Formação Cidadã</h3>
+            <p class="impacto__card-text">Forma cidadãos digitais conscientes de seus direitos, deveres e
+              responsabilidades online.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== MINISTRANTES ==================== -->
+    <section class="section ministrantes" id="ministrantes" aria-labelledby="ministrantes-title">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="label">Quem Ministra</span>
+          <h2 class="section__title" id="ministrantes-title">Ministrantes</h2>
+        </div>
+
+        <div class="ministrantes__grid">
+          <article class="ministrante__card reveal">
+            <div class="ministrante__photo">
+              <img src="img/ministrante-2.jpeg" alt="Foto de Luis Felipe Nascimento Santana" width="400" height="400"
+                loading="lazy">
+            </div>
+            <div class="ministrante__info">
+              <h3 class="ministrante__name">Luis Felipe Nascimento Santana</h3>
+              <span class="ministrante__role label">Estudande do Curso de Ciência da Computação</span>
+            </div>
+          </article>
+
+          <article class="ministrante__card reveal">
+            <div class="ministrante__photo">
+              <img src="img/ministrante-1.jpeg" alt="Foto de Valdeci Martins Mota Neto" width="400" height="400"
+                loading="lazy">
+            </div>
+            <div class="ministrante__info">
+              <h3 class="ministrante__name">Valdeci Martins Mota Neto</h3>
+              <span class="ministrante__role label">Estudande do Curso de Ciência da Computação</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== GALERIA ==================== -->
+    <section class="section galeria" id="galeria" aria-labelledby="galeria-title">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="label">Registros</span>
+          <h2 class="section__title" id="galeria-title">Galeria</h2>
+          <div class="section__divider" aria-hidden="true"></div>
+          <p class="section__description">
+            Momentos das oficinas, interações e aprendizado coletivo em ação.
+          </p>
+        </div>
+
+        <div class="galeria__grid" id="galeriaGrid">
+          <button class="galeria__item reveal" data-index="0" aria-label="Abrir imagem: Primeiro dia de curso">
+            <img src="/img/galeria1.jpg" alt="Primeiro dia de curso" width="600" height="400" loading="lazy">
+            <span class="galeria__overlay" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607ZM10.5 7.5v6m3-3h-6" />
+              </svg>
+            </span>
+          </button>
+          <button class="galeria__item reveal" data-index="1" aria-label="Abrir imagem: Encerramento do dia 1">
+            <img src="img/sobre.jpg" alt="Encerramento do dia 1" width="600" height="400" loading="lazy">
+            <span class="galeria__overlay" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607ZM10.5 7.5v6m3-3h-6" />
+              </svg>
+            </span>
+          </button>
+          <button class="galeria__item reveal" data-index="2" aria-label="Abrir imagem: Apresentação do conteúdo">
+            <img src="img/galeria2.jpg" alt="Apresentação do conteúdo" width="600" height="400" loading="lazy">
+            <span class="galeria__overlay" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607ZM10.5 7.5v6m3-3h-6" />
+              </svg>
+            </span>
+          </button>
+          <button class="galeria__item reveal" data-index="3" aria-label="Abrir imagem: Encerramento do dia 2">
+            <img src="img/galeria3.jpg" alt="Encerramento do dia 2" width="600" height="400" loading="lazy">
+            <span class="galeria__overlay" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607ZM10.5 7.5v6m3-3h-6" />
+              </svg>
+            </span>
+          </button>
+          <button class="galeria__item reveal" data-index="4" aria-label="Abrir imagem: Apresentação de casos reais">
+            <img src="img/galeria4.jpg" alt="Apresentação de casos reais" width="600" height="400" loading="lazy">
+            <span class="galeria__overlay" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607ZM10.5 7.5v6m3-3h-6" />
+              </svg>
+            </span>
+          </button>
+          <button class="galeria__item reveal" data-index="5" aria-label="Abrir imagem: Encerramento da oficina">
+            <img src="img/galeria5.jpg" alt="Encerramento da oficina com a comunidade" width="600" height="400"
+              loading="lazy">
+            <span class="galeria__overlay" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607ZM10.5 7.5v6m3-3h-6" />
+              </svg>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== RESULTADOS ==================== -->
+    <section class="section resultados" id="resultados" aria-labelledby="resultados-title">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="label">Números que Inspiram</span>
+          <h2 class="section__title" id="resultados-title">Impacto do Projeto</h2>
+          <div class="section__divider" aria-hidden="true"></div>
+        </div>
+
+        <div class="resultados__grid">
+          <div class="resultado__card reveal">
+            <div class="resultado__number" data-count="4" data-suffix="">0</div>
+            <span class="resultado__label label">Pessoas Impactadas</span>
+            <p class="resultado__desc">Participantes diretos das oficinas presenciais</p>
+          </div>
+          <div class="resultado__card reveal">
+            <div class="resultado__number" data-count="3" data-suffix="">0</div>
+            <span class="resultado__label label">Dias de Aula</span>
+            <p class="resultado__desc">Jornada intensiva de aprendizado prático</p>
+          </div>
+          <div class="resultado__card reveal">
+            <div class="resultado__number" data-count="10" data-suffix="">0</div>
+            <span class="resultado__label label">Horas de Conteúdo</span>
+            <p class="resultado__desc">Material abordado com profundidade e interatividade</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONCLUSÃO ==================== -->
+    <section class="section conclusao" id="conclusao" aria-labelledby="conclusao-title">
+      <div class="container">
+        <div class="conclusao__wrapper reveal">
+          <div class="section__header">
+            <span class="label">Reflexões Finais</span>
+            <h2 class="section__title" id="conclusao-title">Encerramento e Conclusões</h2>
+            <div class="section__divider" aria-hidden="true"></div>
+          </div>
+
+          <div class="conclusao__content">
+            <p>
+              O projeto <strong>Proteja-se Online</strong> demonstrou que a educação digital é um direito
+              fundamental e uma ferramenta poderosa de transformação social. Em poucos dias de oficinas,
+              conseguimos despertar o interesse, a curiosidade e a autonomia dos participantes.
+            </p>
+            <p>
+              Os feedbacks recebidos reforçam a importância de continuar expandindo essa iniciativa.
+              Muitos participantes relataram que gostaram do conteúdo que foi abordado de forma clara e acessível.
+            </p>
+            <p>
+              Acreditamos que cada pessoa capacitada é um multiplicador de conhecimento dentro de sua
+              família e comunidade. O impacto vai além dos números — ele se manifesta na segurança,
+              na dignidade e na cidadania digital de cada indivíduo alcançado.
+            </p>
+          </div>
+
+          <blockquote class="conclusao__quote">
+            <svg class="conclusao__quote-icon" xmlns="http://www.w3.org/2000/svg" fill="currentColor"
+              viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M4.583 17.321C3.553 16.227 3 15 3 13.011c0-3.5 2.457-6.637 6.03-8.29l1.366 1.991c-3.453 1.267-5.789 3.916-5.789 7.021 0 1.695.69 3.352 2.086 4.65H4.583zm11.834 0c-1.03-1.094-1.583-2.321-1.583-4.31 0-3.5 2.457-6.637 6.03-8.29l1.366 1.991c-3.453 1.267-5.789 3.916-5.789 7.021 0 1.695.69 3.352 2.086 4.65h-3.11z" />
+            </svg>
+            <p>"A tecnologia deve ser uma ponte para a inclusão, nunca uma barreira. Proteger-se online é um ato de
+              cidadania."</p>
+            <cite>— Proteja-se Online</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== RESUMO DO CONTEÚDO ==================== -->
+    <section class="section resumo" id="resumo" aria-labelledby="resumo-title">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="label">Grade do Mini-Curso</span>
+          <h2 class="section__title" id="resumo-title">Resumo do Conteúdo Abordado</h2>
+          <div class="section__divider" aria-hidden="true"></div>
+          <p class="section__description">
+            Uma breve descrição dos tópicos que foram abordados ao longo das oficinas.
+          </p>
+        </div>
+
+        <div class="accordion" id="accordion">
+          <div class="accordion__item reveal">
+            <button class="accordion__header" aria-expanded="false" aria-controls="acc-panel-1" id="acc-btn-1">
+              <span class="accordion__number">01</span>
+              <span class="accordion__title">Introdução à Segurança Digital</span>
+              <svg class="accordion__icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                stroke-width="2" stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+              </svg>
+            </button>
+            <div class="accordion__panel" id="acc-panel-1" role="region" aria-labelledby="acc-btn-1" hidden>
+              <p>Conceitos fundamentais sobre o ambiente digital, importância da proteção pessoal online e panorama dos
+                principais riscos na internet.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item reveal">
+            <button class="accordion__header" aria-expanded="false" aria-controls="acc-panel-2" id="acc-btn-2">
+              <span class="accordion__number">02</span>
+              <span class="accordion__title">Senhas e Autenticação</span>
+              <svg class="accordion__icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                stroke-width="2" stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+              </svg>
+            </button>
+            <div class="accordion__panel" id="acc-panel-2" role="region" aria-labelledby="acc-btn-2" hidden>
+              <p>Criação de senhas seguras, uso de gerenciadores de senhas, autenticação em dois fatores e boas práticas
+                de acesso a contas.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item reveal">
+            <button class="accordion__header" aria-expanded="false" aria-controls="acc-panel-3" id="acc-btn-3">
+              <span class="accordion__number">03</span>
+              <span class="accordion__title">Privacidade e Proteção de Dados</span>
+              <svg class="accordion__icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                stroke-width="2" stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+              </svg>
+            </button>
+            <div class="accordion__panel" id="acc-panel-3" role="region" aria-labelledby="acc-btn-3" hidden>
+              <p>LGPD na prática, configurações de privacidade em redes sociais, compartilhamento consciente de
+                informações pessoais.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item reveal">
+            <button class="accordion__header" aria-expanded="false" aria-controls="acc-panel-4" id="acc-btn-4">
+              <span class="accordion__number">04</span>
+              <span class="accordion__title">Golpes e Fraudes Online</span>
+              <svg class="accordion__icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                stroke-width="2" stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+              </svg>
+            </button>
+            <div class="accordion__panel" id="acc-panel-4" role="region" aria-labelledby="acc-btn-4" hidden>
+              <p>Identificação de phishing, golpes por WhatsApp, fake news, links maliciosos e como denunciar situações
+                de fraude.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item reveal">
+            <button class="accordion__header" aria-expanded="false" aria-controls="acc-panel-5" id="acc-btn-5">
+              <span class="accordion__number">05</span>
+              <span class="accordion__title">Redes Sociais e Cidadania Digital</span>
+              <svg class="accordion__icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                stroke-width="2" stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+              </svg>
+            </button>
+            <div class="accordion__panel" id="acc-panel-5" role="region" aria-labelledby="acc-btn-5" hidden>
+              <p>Uso responsável das redes, cyberbullying, pegada digital, direitos e deveres do cidadão no ambiente
+                online.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item reveal">
+            <button class="accordion__header" aria-expanded="false" aria-controls="acc-panel-6" id="acc-btn-6">
+              <span class="accordion__number">06</span>
+              <span class="accordion__title">Encerramento e Próximos Passos</span>
+              <svg class="accordion__icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                stroke-width="2" stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+              </svg>
+            </button>
+            <div class="accordion__panel" id="acc-panel-6" role="region" aria-labelledby="acc-btn-6" hidden>
+              <p>Recapitulação dos aprendizados, recursos de apoio, canais de denúncia e orientações para continuar a
+                jornada de proteção digital.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== LIGHTBOX ==================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visualizador de imagens" hidden>
+    <button class="lightbox__close" id="lightboxClose" aria-label="Fechar visualizador">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"
+        aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+      </svg>
+    </button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Imagem anterior">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"
+        aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5 8.25 12l7.5-7.5" />
+      </svg>
+    </button>
+    <div class="lightbox__content">
+      <img src="" alt="" id="lightboxImage" class="lightbox__image">
+      <p class="lightbox__caption" id="lightboxCaption"></p>
+    </div>
+    <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Próxima imagem">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"
+        aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
+      </svg>
+    </button>
+  </div>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer" id="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <img src="img/Logo.svg" alt="Logo Proteja-se Online" class="footer__logo" width="200" height="60">
+          <p class="footer__desc">
+            Projeto social dedicado à educação digital, segurança na internet e inclusão tecnológica
+            para comunidades em situação de vulnerabilidade.
+          </p>
+        </div>
+
+        <nav class="footer__links" aria-label="Links rápidos">
+          <h3 class="footer__title">Links Rápidos</h3>
+          <ul>
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#sobre">Sobre o Projeto</a></li>
+            <li><a href="#impacto">Impacto</a></li>
+            <li><a href="#ministrantes">Ministrantes</a></li>
+            <li><a href="#galeria">Galeria</a></li>
+            <li><a href="#resultados">Resultados</a></li>
+            <li><a href="#conclusao">Conclusão</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__social">
+          <h3 class="footer__title">Redes Sociais</h3>
+          <div class="footer__social-links">
+            <a href="#" class="footer__social-link" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M13.19 8.688a4.5 4.5 0 0 1 1.242 7.244l-4.5 4.5a4.5 4.5 0 0 1-6.364-6.364l1.757-1.757m13.35-.622 1.757-1.757a4.5 4.5 0 0 0-6.364-6.364l-4.5 4.5a4.5 4.5 0 0 0 1.242 7.244" />
+              </svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M15 19.128a9.38 9.38 0 0 0 2.625.372 9.337 9.337 0 0 0 4.121-.952 4.125 4.125 0 0 0-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 0 1 8.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0 1 11.964-3.07M12 6.375a3.375 3.375 0 1 1-6.75 0 3.375 3.375 0 0 1 6.75 0Zm8.25 2.25a2.625 2.625 0 1 1-5.25 0 2.625 2.625 0 0 1 5.25 0Z" />
+              </svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="m15.75 10.5 4.72-4.72a.75.75 0 0 1 1.28.53v11.38a.75.75 0 0 1-1.28.53l-4.72-4.72M4.5 18.75h9a2.25 2.25 0 0 0 2.25-2.25v-9a2.25 2.25 0 0 0-2.25-2.25h-9A2.25 2.25 0 0 0 2.25 7.5v9a2.25 2.25 0 0 0 2.25 2.25Z" />
+              </svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="E-mail" target="_blank" rel="noopener noreferrer">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; 2026 Projeto Hero — Proteja-se Online. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- GSAP -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
