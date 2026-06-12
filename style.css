@@ -1175,6 +1175,30 @@ p {
   color: rgba(237, 242, 244, 0.4);
 }
 
+.footer__top {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 1.75rem;
+  align-items: center;
+}
+
+.footer__top-box {
+  border: 2px solid white;
+  width: 100px;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+}
+
+.footer__top-icon {
+  width: 48px;
+  height: 48px;
+  transform: rotate(180deg);
+}
+
 /* ==========================================================================
    RESPONSIVIDADE — Mobile First
    ========================================================================== */
